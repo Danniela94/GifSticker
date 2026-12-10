@@ -1,0 +1,21 @@
+*.iml
+.DS_Store
+# Gradle, Android Studio and generated build output
+.gradle/
+.kotlin/
+.idea/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Signing material and local secrets
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+
+# Generated packages are attached to GitHub Releases instead of source history
+*.apk
+*.aab
